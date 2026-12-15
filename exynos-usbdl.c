@@ -71,6 +71,13 @@ static target_data targets[] = {
 		{0x02021800,	0x02020F18},
 	},
 	{
+		.name = "Exynos7570",
+		.supports_zero_length_bulk_exploit = true,
+		.supports_get_configuration_exploit = false, //someone smarter should try to find offset
+		//XFER_BUFFER,	RA_PTR
+		{0x02021800,	0x02020F18},
+	},
+	{
 		.name = "Exynos7870",
 		.supports_zero_length_bulk_exploit = true,
 		.supports_get_configuration_exploit = true,
